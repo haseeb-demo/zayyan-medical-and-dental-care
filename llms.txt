@@ -1,0 +1,9 @@
+# /Zayyan medical and dental care/
+
+Canonical Origin: https://haseeb-demo.github.io/zayyan-medical-and-dental-care
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/zayyan-medical-and-dental-care/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/zayyan-medical-and-dental-care/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/zayyan-medical-and-dental-care/robots.txt): Crawler rules and permissions.
